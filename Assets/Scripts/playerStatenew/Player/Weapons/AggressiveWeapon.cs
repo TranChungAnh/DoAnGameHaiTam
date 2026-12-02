@@ -30,25 +30,12 @@
     private void CheckMeleeAttack()
     {
         WeaponAttackDetails attackDetails = aggressiveWeaponData.AttackDetails[attackCount];
-        States playerHP = core != null ? core.GetCoreComponent<States>() : null;
 
         foreach (IDamageable target in detectedDamageables.ToList())
         {
-            Component hit = target as Component;
-            if (hit == null)
-                continue;
-
-            Entity enemy = hit.GetComponentInParent<Entity>();
-            States enemyHP = enemy != null ? enemy.GetComponentInChildren<States>() : null;
-            bool wasAlive = enemyHP != null && enemyHP.currentHealth > 0f;
-
-            target.Damage(attackDetails.damageAmount);
-
-            // Chỉ hồi khi chính đòn này làm HP của quái từ dương về 0.
-            if (wasAlive && enemyHP != null && enemyHP.currentHealth <= 0f &&
-                playerHP != null && playerHP.currentHealth > 0f)
+            if (target is Component hit && hit != null)
             {
-                playerHP.IncreaseHealth(playerHP.maxHealth * 0.15f);
+                target.Damage(attackDetails.damageAmount);
             }
         }
     }

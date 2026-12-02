@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f6cb9addb98f6f242938027e5ee12ce8, type: 3}
+  m_Name: Item_HealthPotion
+  m_EditorClassIdentifier: 
+  itemID: health_potion
+  itemName: "B\xECnh h\u1ED3i m\xE1u"
+  icon: {fileID: -1395530260, guid: 3a379a8d7bc5b2746956d9626207488c, type: 3}
+  description: "H\u1ED3i 10% HP t\u1ED1i \u0111a khi s\u1EED d\u1EE5ng"
+  itemType: 4
+  toolType: 0
+  worldPrefab: {fileID: 7647914852611895049, guid: f39449570f836554ab0c4bfaddbc9b69, type: 3}
+  cropData: {fileID: 0}

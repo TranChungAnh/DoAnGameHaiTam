@@ -48,6 +48,7 @@ MonoBehaviour:
   deathParticles:
   - {fileID: 9132346964782662110, guid: a9c9d06bd8900ff468eb111966117cd7, type: 3}
   - {fileID: 3485277946808828618, guid: ff008a3f4e4a84746ba81fb3826eeab1, type: 3}
+  - {fileID: 7647914852611895049, guid: f39449570f836554ab0c4bfaddbc9b69, type: 3}
 --- !u!1 &373889883840783757
 GameObject:
   m_ObjectHideFlags: 0

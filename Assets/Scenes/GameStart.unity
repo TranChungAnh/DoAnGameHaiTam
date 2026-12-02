@@ -842,7 +842,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "\u0110\u1EA3o H\u1EA3i T\xE2m "
+  m_text: "\u0110\u1EA3o H\u1EA3i V\u1ECDng"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 519006ca2f39d224db06d2b1528636da, type: 2}
   m_sharedMaterial: {fileID: 2164040, guid: 519006ca2f39d224db06d2b1528636da, type: 2}

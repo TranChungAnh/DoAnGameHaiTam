@@ -190,6 +190,9 @@ public class PlayerInputHandler : MonoBehaviour
 
         if (context.started)
         {
+            if (context.control?.device is Mouse mouse &&
+        HealthPotionButton.IsUnderPointer(mouse.position.ReadValue()))
+                return;
             if (attackInput != null && attackInput.Length > 0)
             {
                 attackInput[(int)CombatInputs.primary] = true;

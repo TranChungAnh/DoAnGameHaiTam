@@ -236,6 +236,7 @@ MonoBehaviour:
   deathParticles:
   - {fileID: 0}
   - {fileID: 6691590427822376879, guid: fc3596ad142c6d049b567948c3cb36d2, type: 3}
+  - {fileID: 7647914852611895049, guid: f39449570f836554ab0c4bfaddbc9b69, type: 3}
 --- !u!1 &3122887049451141861
 GameObject:
   m_ObjectHideFlags: 0
@@ -729,6 +730,11 @@ MonoBehaviour:
   core: {fileID: 4384582505542072151}
   maxHealth: 100
   currentHealth: 0
+  enableRegen: 1
+  playerRegenDelay: 3
+  playerRegenRate: 5
+  enemyRegenDelay: 6
+  enemyRegenRate: 3
 --- !u!61 &4529028433864823410
 BoxCollider2D:
   m_ObjectHideFlags: 0
